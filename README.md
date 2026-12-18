@@ -1,5 +1,5 @@
-🎧 Spotify Customer Segmentation & User Persona Analysis
-From listening behaviour to actionable user personas — using Python, Machine Learning, and Databricks.
+**🎧 Spotify Customer Segmentation & User Persona Analysis
+From listening behaviour to actionable user personas — using Python, Machine Learning, and Databricks.**
 
 🌟 Project Overview
 This project explores how Spotify users interact with a music-streaming platform and groups them into meaningful behavioural segments. It identifies patterns in listening intensity, session habits, engagement, skips, likes, and ad interactions.
